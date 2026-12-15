@@ -1419,6 +1419,7 @@
     ]
   },
   {
+    "id": "roket-neon-led-ocuk-odasi-dekoru-1795618632151",
     "title": "🚀 Roket Neon LED Çocuk Odası Dekoru",
     "category": "Ev Dekorasyon",
     "productType": "Neon",
@@ -1453,7 +1454,46 @@
     "hoverImages": [
       "/uploads/roket-neon-led-ocuk-odasi-dekoru-1795618632151/galeri-1-1795619341946-0gclv3.jpg",
       "/uploads/roket-neon-led-ocuk-odasi-dekoru-1795618632151/galeri-2-1795619341948-stz27h.jpg"
+    ]
+  },
+  {
+    "title": "Eyüpspor Özel Seri Neon LED Duvar Dekoru 💛💜",
+    "category": "Takımlar",
+    "productType": "Neon",
+    "sizesEnabled": true,
+    "sizeOptions": [
+      {
+        "label": "30 cm",
+        "price": "3500"
+      },
+      {
+        "label": "40 cm",
+        "price": "3900"
+      },
+      {
+        "label": "50 cm",
+        "price": "4400"
+      },
+      {
+        "label": "Özel ölçü",
+        "price": "Teklif Al"
+      }
     ],
-    "id": "roket-neon-led-ocuk-odasi-dekoru-1795618632151"
+    "remoteEnabled": true,
+    "price30": "3500",
+    "price40": "3900",
+    "price50": "4400",
+    "specialPrice": "Teklif Al",
+    "remoteExtra": "250",
+    "description": "<h3>🌟 Eyüpspor Özel Seri Neon LED Duvar Dekoru</h3><p><strong>Sarı-Mor Sevdanı Duvarına Taşı! 💛💜</strong></p><p>Eyüpspor sevgisini yaşam alanlarında hissetmek isteyen taraftarlar için tasarlanan özel seri Neon LED duvar dekoru! Armanın karakteristik <strong>sarı-mor çapraz şeritleri, Türk bayrağı ve 1919 detayı</strong>, kulübün özgün kimliğini yansıtır. Salonunuzda, genç odanızda veya ofisinizde başköşeyi alacak bu özel tasarım, Eyüpspor’a gönül veren sevdikleriniz için de unutulmaz bir hediye seçeneğidir.</p><p>Işık kapalıyken armanın canlı sarı-mor renkleri ve karakteristik detayları tüm güzelliğiyle görünür. Işık açıldığında kalkanın çevresini saran <strong>gün ışığı rengindeki neon</strong>, sıcak ve etkileyici bir atmosfer oluşturur. Maç günlerinde taraftar köşenize, akşamları ise yaşam alanınıza dekoratif ışık katar.</p><h3>🛠️ Teknik Özellikler</h3><ul><li><strong>Ürün Formu</strong> — Eyüpspor arması biçiminde kalkan duvar dekoru.</li><li><strong>Aydınlatma Teknolojisi</strong> — Esnek silikon Neon LED.</li><li><strong>Arma Renkleri</strong> — Sarı, mor, kırmızı ve beyaz.</li><li><strong>Neon Rengi</strong> — Gün ışığı (sıcak beyaz).</li><li><strong>Neon Yerleşimi</strong> — Armanın dış çevresini saran kesintisiz neon.</li></ul><h3>✨ Neden 3Dbade Özel Serisi?</h3><ul><li><strong>Özgün Amblem Tasarımı</strong> — Sarı-mor şeritler, ay-yıldız ve 1919 detayıyla armanın karakteristik çizgileri korunmuştur.</li><li><strong>Göz Alıcı Neon Aydınlatma</strong> — Gün ışığı tonundaki neon, armanın kalkan formunu belirginleştirerek duvarınıza sıcak ve estetik bir görünüm kazandırır.</li><li><strong>Taraftara Özel Hediye</strong> — Eyüpspor’a gönül verenlerin salonunda, genç odasında veya ofisinde sergileyebileceği özel bir ışıklı duvar dekorudur.</li></ul><h3>📦 Paket İçeriği</h3><ol><li>Eyüpspor Neon LED Amblem Dekoru</li></ol><blockquote><p><em><strong>Hayal Et, Baskıla, Yaşa! 💛💜</strong></em><br>Sarı-mor sevdanı duvarının başköşesine taşı. Eyüpspor’un maç günü heyecanını neonun ışıltısıyla evinde yaşat!</p></blockquote><!--EndFragment-->",
+    "technical": "Ölçü\n30, 40, 50 cm veya özel ölçü\n\nMalzeme\n4 mm şeffaf, kontur kesim pleksi\n\nAydınlatma\n12V esnek silikon neon LED\n\nKablo\nYaklaşık 2 metre\n\nPaket içeriği\nNeon dekor ve 12V adaptör",
+    "mainImage": "/uploads/ey-pspor-zel-seri-neon-led-duvar-dekoru-1797333324049/ana-1797333539092-nx4spx.jpg",
+    "hoverImages": [
+      "/uploads/ey-pspor-zel-seri-neon-led-duvar-dekoru-1797333324049/galeri-1-1797333539094-lm15lt.jpg",
+      "/uploads/ey-pspor-zel-seri-neon-led-duvar-dekoru-1797333324049/galeri-2-1797333539098-8cs3v7.jpg",
+      "/uploads/ey-pspor-zel-seri-neon-led-duvar-dekoru-1797333324049/galeri-3-1797333539099-2m0grb.jpg",
+      "/uploads/ey-pspor-zel-seri-neon-led-duvar-dekoru-1797333324049/galeri-4-1797333539101-f3fzti.jpg"
+    ],
+    "id": "ey-pspor-zel-seri-neon-led-duvar-dekoru-1797333324049"
   }
 ]
